@@ -1,7 +1,7 @@
 /*
 
     LiCK  Library for ChucK.
-    Copyright (c) 2007-2025 held jointly by the individual authors.
+    Copyright (c) 2007-2026 held jointly by the individual authors.
 
     This file is part of LiCK.
 
@@ -20,8 +20,10 @@
 
 */
 
+
 @import "../collect/IntArrayList"
 @import "../fn/Predicate"
+
 
 public class Pattern extends Predicate
 {
@@ -77,5 +79,39 @@ public class Pattern extends Predicate
     fun int hasNext(int _index)
     {
         return ((_index + 1) < pattern.size());
+    }
+
+    // display
+
+    fun string toString(string pulse, string pause)
+    {
+        string s;
+        for (0 => int i; i < size(); i++)
+        {
+            if (pattern.get(i))
+            {
+                pulse +=> s;
+            }
+            else
+            {
+                pause +=> s;
+            }
+        }
+        return s;
+    }
+
+    fun string toString()
+    {
+        return toString("x", "-");
+    }
+
+    fun void dump(string pulse, string pause)
+    {
+        <<<toString(pulse, pause)>>>;
+    }
+
+    fun void dump()
+    {
+        <<<toString()>>>;
     }
 }

@@ -1,7 +1,7 @@
 /*
 
     LiCK  Library for ChucK.
-    Copyright (c) 2007-2025 held jointly by the individual authors.
+    Copyright (c) 2007-2026 held jointly by the individual authors.
 
     This file is part of LiCK.
 
@@ -21,7 +21,7 @@
 */
 
 <<<"LiCK  Library for ChucK.">>>;
-<<<"Copyright (c) 2007-2025 held jointly by the individual authors.">>>;
+<<<"Copyright (c) 2007-2026 held jointly by the individual authors.">>>;
 <<<"Licensed GNU General Public License (GPL), version 3 or later.">>>;
 
 // path to LiCK import.ck ...
@@ -112,6 +112,8 @@ Machine.add(path + "lick/fn/Uniform.ck");
 Machine.add(path + "lick/fn/Chance.ck");
 Machine.add(path + "lick/fn/Doom.ck");
 Machine.add(path + "lick/fn/Gaussian.ck");
+Machine.add(path + "lick/fn/Quasirandom.ck");
+Machine.add(path + "lick/fn/QuasirandomWalk.ck");
 Machine.add(path + "lick/fn/Xorshift.ck");
 
 // random predicates
@@ -381,6 +383,7 @@ Machine.add(path + "lick/dist/BucketBrigade.ck");
 Machine.add(path + "lick/dist/Clip.ck");
 Machine.add(path + "lick/dist/Dist.ck");
 Machine.add(path + "lick/dist/Foldr.ck");
+Machine.add(path + "lick/dist/Bezier.ck");
 Machine.add(path + "lick/dist/Bitr.ck");
 Machine.add(path + "lick/dist/FullRectifier.ck");
 Machine.add(path + "lick/dist/Invert.ck");
@@ -395,6 +398,7 @@ Machine.add(path + "lick/dist/KijjazDist.ck");
 Machine.add(path + "lick/dist/KijjazDist2.ck");
 Machine.add(path + "lick/dist/KijjazDist3.ck");
 Machine.add(path + "lick/dist/KijjazDist4.ck");
+Machine.add(path + "lick/dist/KneeClip.ck");
 Machine.add(path + "lick/dist/SoftClip.ck");
 Machine.add(path + "lick/dist/SoftLimit.ck");
 
@@ -411,6 +415,8 @@ Machine.add(path + "lick/module/Module8.ck");
 // lfo stuff, package lfo
 Machine.add(path + "lick/lfo/Hyper.ck");
 Machine.add(path + "lick/lfo/SampleHold.ck");
+Machine.add(path + "lick/lfo/Slew.ck");
+Machine.add(path + "lick/lfo/NoiseFloor.ck");
 Machine.add(path + "lick/lfo/SlewStep.ck");
 Machine.add(path + "lick/lfo/SmoothSampleHold.ck");
 Machine.add(path + "lick/lfo/Lfo.ck");
@@ -500,8 +506,10 @@ Machine.add(path + "lick/effect/OilCan.ck");
 Machine.add(path + "lick/effect/Cascade.ck");
 Machine.add(path + "lick/effect/Caves.ck");
 Machine.add(path + "lick/effect/Delta.ck");
+Machine.add(path + "lick/effect/Discrete.ck");
 Machine.add(path + "lick/effect/Expo.ck");
 Machine.add(path + "lick/effect/Pass.ck");
+Machine.add(path + "lick/effect/PhasingDelay.ck");
 Machine.add(path + "lick/effect/Ruins.ck");
 Machine.add(path + "lick/effect/Spekt.ck");
 
@@ -531,6 +539,11 @@ Machine.add(path + "lick/delay/StereoFeedbackMachines.ck");
 Machine.add(path + "lick/delay/Smear.ck");
 Machine.add(path + "lick/delay/ScaleSmear.ck");
 Machine.add(path + "lick/delay/Swirl.ck");
+Machine.add(path + "lick/delay/MonoInChorus6.ck");
+Machine.add(path + "lick/delay/MonoInChorus6I.ck");
+Machine.add(path + "lick/delay/MonoInChorus60.ck");
+Machine.add(path + "lick/delay/StereoInChorus6.ck");
+Machine.add(path + "lick/delay/StereoInChorus60.ck");
 
 // synth/osc, package synth
 Machine.add(path + "lick/synth/Banks.ck");
@@ -551,6 +564,8 @@ Machine.add(path + "lick/synth/SubGen.ck");
 Machine.add(path + "lick/synth/SeptSubGen.ck");
 Machine.add(path + "lick/synth/VoiceOfSaturn.ck");
 Machine.add(path + "lick/synth/Wrapper.ck");
+Machine.add(path + "lick/synth/GiuliozSupersaw.ck");
+Machine.add(path + "lick/synth/SzaboSupersaw.ck");
 
 // kick/bass drum synthesis, package kick
 Machine.add(path + "lick/kick/Boom.ck");
