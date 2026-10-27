@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Breeze"
+@import "../lick"
 
 
 adc => Breeze breeze => dac;

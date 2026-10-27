@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/midi/FiltatronMidi"
+@import "../lick"
 
 FiltatronMidi filtatron;
 filtatron.open(0);

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/ladspa/caps/Scape"
+@import "../lick"
 
 Scape scape;
 

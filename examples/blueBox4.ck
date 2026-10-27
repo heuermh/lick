@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/effect/Effect"
-@import "../lick/ladspa/rubberband/Rubberband"
+@import "../lick"
 
 
 class DcOffset extends Chugen

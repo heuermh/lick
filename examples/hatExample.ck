@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/hat/Hat"
+@import "../lick"
 
 Hat hat => dac;
 

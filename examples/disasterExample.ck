@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/Disaster"
+@import "../lick"
 
 
 adc => Disaster disaster => dac;

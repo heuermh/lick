@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Freeze"
+@import "../lick"
 
 Freeze.create() @=> Freeze freeze;
 0.4 => freeze.mix;

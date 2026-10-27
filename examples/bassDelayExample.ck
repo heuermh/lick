@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scales"
-@import "../lick/synth/BassDelay"
+@import "../lick"
 
 
 BassDelay bd => dac;

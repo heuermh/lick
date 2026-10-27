@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Mesmerizer"
+@import "../lick"
 
 Mesmerizer mesmerizer => dac;
 330.0 => mesmerizer.filterFreq;

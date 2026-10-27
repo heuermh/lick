@@ -26,7 +26,7 @@
 // with his own CryBaby.  See:
 // https://ccrma.stanford.edu/realsimple/faust_strings/faust_strings.pdf
 
-@import "../lick/effect/CryBaby"
+@import "../lick"
 
 
 // OK, now let's test this baby!!

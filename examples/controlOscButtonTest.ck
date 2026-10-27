@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/osc/ControlOscServer"
+@import "../lick"
 
 
 ControlOscServer controlOsc;

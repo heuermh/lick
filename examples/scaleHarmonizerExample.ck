@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/effect/Harmonizer"
-@import "../lick/effect/Harmonizers"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
+@import "../lick"
 
 Scales.minorBlues(220.0) @=> Scale minorBlues;
 

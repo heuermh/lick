@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/LoopReverb"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 adc => LoopReverb loopReverb => dac;
 

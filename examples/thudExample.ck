@@ -20,12 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
-@import "../lick/kick/Thud"
-@import "../lick/sample/Sample"
-@import "../lick/sample/Samples"
+@import "../lick"
 
 // noise sample
 Samples.createSample("samples/AkaiMpc60/OpenHat.wav") @=> Sample sample;

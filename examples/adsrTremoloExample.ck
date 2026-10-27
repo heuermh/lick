@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/AdsrTremolo"
+@import "../lick"
 
 
 AdsrTremolo adsrTremolo;

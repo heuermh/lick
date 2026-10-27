@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Delta"
+@import "../lick"
 
 
 adc => Delta delta => dac;

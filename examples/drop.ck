@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/analysis/SigmuGainFollower"
-@import "../lick/analysis/SigmuPitchFollower"
-@import "../lick/effect/Effect"
-@import "../lick/interval/Intervals"
+@import "../lick"
 
 /*
 

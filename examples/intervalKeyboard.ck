@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/collect/ArrayList"
-@import "../lick/device/Keyboard"
-@import "../lick/interval/Interval"
-@import "../lick/interval/Intervals"
+@import "../lick"
 
 BeeThree bt => dac;
 440 => bt.freq;

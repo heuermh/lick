@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Foldback"
+@import "../lick"
 
 adc => Foldback foldback => dac;
 

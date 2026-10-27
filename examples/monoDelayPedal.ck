@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/delay/MonoDelay"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 MonoDelay d;
 Gain wet;

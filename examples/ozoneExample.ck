@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/MAudioOzone"
+@import "../lick"
 
 class DumpPitch extends IntIntProcedure
 {

@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/effect/DigitalDelay"
-@import "../lick/ladspa/caps/Amp"
-@import "../lick/ladspa/caps/Cabinet"
+@import "../lick"
 
 /*
 

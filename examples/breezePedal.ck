@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Breeze"
+@import "../lick"
 
 
 adc => Breeze breeze => dac;

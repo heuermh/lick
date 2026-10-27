@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Totter"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 Totter totter;
 

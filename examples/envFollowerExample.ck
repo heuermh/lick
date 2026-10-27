@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/analysis/EnvelopeFollower"
+@import "../lick"
 
 adc => EnvelopeFollower env => blackhole;
 

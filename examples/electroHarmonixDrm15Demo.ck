@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/ElectroHarmonixDrm15"
+@import "../lick"
 
 ElectroHarmonixDrm15 drm15;
 drm15.demo();

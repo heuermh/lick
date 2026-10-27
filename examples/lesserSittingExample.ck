@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/LesserSitting"
+@import "../lick"
 
 adc => LesserSitting lesserSitting => dac;
 

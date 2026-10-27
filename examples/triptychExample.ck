@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Triptych"
+@import "../lick"
 
 Triptych triptych;
 adc => triptych => dac;

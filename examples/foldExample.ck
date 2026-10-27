@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/synth/Fold"
+@import "../lick"
 
 Fold f => dac;
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/interval/Intervals"
-@import "../lick/osc/ControlOscServer"
+@import "../lick"
 
 BeeThree bt => dac;
 440 => bt.freq;

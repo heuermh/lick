@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Spekt"
+@import "../lick"
 
 Spekt spekt;
 

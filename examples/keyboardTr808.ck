@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/Keyboard"
-@import "../lick/drum/RolandTr808"
+@import "../lick"
 
 RolandTr808 rolandTr808;
 

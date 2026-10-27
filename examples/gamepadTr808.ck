@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/LogitechGamepadF310"
-@import "../lick/drum/RolandTr808"
+@import "../lick"
 
 RolandTr808 rolandTr808;
 LogitechGamepadF310 gamepad;

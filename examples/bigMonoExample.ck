@@ -21,9 +21,7 @@
 */
 
       
-@import "../lick/drum/BigMono"
-@import "../lick/duration/TimeSignature"
-@import "../lick/loop/Loops"
+@import "../lick"
 
 
 BigMono bigMono;

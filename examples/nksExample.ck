@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/fn/Sometimes"
-@import "../lick/hat/Nks"
+@import "../lick"
 
 Nks nks => dac;
 Sometimes sometimes;

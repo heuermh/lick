@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Smother"
+@import "../lick"
 
 BeeThree bt;
 220.0 => bt.freq;

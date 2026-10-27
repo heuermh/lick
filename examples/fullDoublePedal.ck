@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/FullDouble"
+@import "../lick"
 
 FullDouble fullDouble;
 

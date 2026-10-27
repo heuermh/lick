@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/synth/SeptSubGen"
+@import "../lick"
 
 1::second => now;
 

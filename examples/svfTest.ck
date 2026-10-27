@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/filter/SVF"
+@import "../lick"
 
 SVF svf => blackhole;
 

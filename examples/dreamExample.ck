@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Chords"
-@import "../lick/synth/Dream"
+@import "../lick"
 
 
 Dream dream => NRev reverb => dac;

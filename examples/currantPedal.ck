@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Currant"
+@import "../lick"
 
 
 adc => Currant currant => dac;

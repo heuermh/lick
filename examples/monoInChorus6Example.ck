@@ -1,4 +1,3 @@
-@import "../lick/delay/MonoInChorus6"
 /*
 
     LiCK  Library for ChucK.

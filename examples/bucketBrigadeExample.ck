@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/dist/BucketBrigade"
-@import "../lick/effect/Effect"
+@import "../lick"
 
 //
 // more like a bit crusher than anything else

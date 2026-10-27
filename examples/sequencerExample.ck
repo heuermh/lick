@@ -20,12 +20,7 @@
 
 */
 
-@import "../lick/arp/Pattern"
-@import "../lick/arp/Sequence"
-@import "../lick/arp/Sequencers"
-@import "../lick/arp/Sequences"
-@import "../lick/duration/TimeSignature"
-@import "../lick/loop/Loops"
+@import "../lick"
 
 class Msg extends FloatProcedure
 {

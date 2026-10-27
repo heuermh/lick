@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/EchoArray"
+@import "../lick"
 
 EchoArray echoArray;
 adc => echoArray => dac;

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/MonoDelay"
+@import "../lick"
 
 MonoDelay d;
 

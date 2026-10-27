@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Shim"
+@import "../lick"
 
 adc => Shim shim => dac;
 

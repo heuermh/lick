@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Golden"
+@import "../lick"
 
 TimeSignature.common(110) @=> TimeSignature ts;
 Golden.goldenEighths(ts) @=> Golden golden;

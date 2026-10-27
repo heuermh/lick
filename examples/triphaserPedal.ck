@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Triphaser"
-@import "../lick/interval/Intervals"
+@import "../lick"
 
 Triphaser triphaser;
 

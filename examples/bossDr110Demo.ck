@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/BossDr110"
+@import "../lick"
 
 
 BossDr110 bossDr110;

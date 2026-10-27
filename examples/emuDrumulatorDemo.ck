@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/EmuDrumulator"
+@import "../lick"
 
 EmuDrumulator emuDrumulator;
 emuDrumulator.demo();

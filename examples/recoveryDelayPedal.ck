@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/RecoveryDelay"
+@import "../lick"
 
 adc => RecoveryDelay recoveryDelay => dac;
 

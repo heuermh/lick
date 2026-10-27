@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
-@import "../lick/kick/Thump"
+@import "../lick"
 
 Thump thump;
 

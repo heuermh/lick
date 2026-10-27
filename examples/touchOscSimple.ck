@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/osc/TouchOscServer"
+@import "../lick"
 
 TouchOscServer touchOscServer;
 

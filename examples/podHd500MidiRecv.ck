@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/PodHd500"
+@import "../lick"
 
 class Dump extends IntProcedure
 {

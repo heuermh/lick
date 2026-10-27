@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/AlesisQX25"
+@import "../lick"
 
 
 class KeyOn extends IntIntProcedure

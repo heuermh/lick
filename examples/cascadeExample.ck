@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Cascade"
+@import "../lick"
 
 
 adc => Cascade cascade => dac;

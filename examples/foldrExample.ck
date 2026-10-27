@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/dist/Foldr"
+@import "../lick"
 
 SinOsc sin => Foldr foldr => dac;
 

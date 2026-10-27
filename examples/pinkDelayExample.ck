@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/PinkDelay"
+@import "../lick"
 
 BeeThree bt => PinkDelay pd => dac;
 

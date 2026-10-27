@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/interpolate/Interpolate"
-@import "../lick/module/Module"
+@import "../lick"
 
 class SinModule extends Module
 {

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/Trem"
+@import "../lick"
 
 Trem trem;
 1.0 => float depth;

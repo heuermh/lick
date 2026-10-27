@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/sim/Animoog"
+@import "../lick"
 
 
 Animoog animoog;

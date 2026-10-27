@@ -1,4 +1,4 @@
-@import "../lick/arp/Patterns"
+@import "../lick"
 /*
 
     LiCK  Library for ChucK.

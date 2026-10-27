@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/Joystick"
+@import "../lick"
 
 class DumpButtonUp extends IntProcedure
 {

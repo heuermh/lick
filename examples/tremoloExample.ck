@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Tremolo"
+@import "../lick"
 
 Tremolo tremolo;
 1.0 => float depth;

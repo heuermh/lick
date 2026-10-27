@@ -19,7 +19,7 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
-@import "../lick/drum/BigMono"
+@import "../lick"
 
 
 BigMono bigMono;

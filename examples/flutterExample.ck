@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/effect/Flutter"
-@import "../lick/ladspa/caps/Princeton"
+@import "../lick"
 
 adc => Flutter flutter => Princeton princeton => dac;
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/arp/Sequence"
-@import "../lick/arp/Sequences"
+@import "../lick"
 
 class Msg extends FloatProcedure
 {

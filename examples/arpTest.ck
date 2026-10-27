@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/arp/Arpeggiators"
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Chords"
-@import "../lick/loop/Loops"
+@import "../lick"
 
 
 class Msg extends FloatProcedure

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Ring"
+@import "../lick"
 
 adc => Ring ring => dac;
 

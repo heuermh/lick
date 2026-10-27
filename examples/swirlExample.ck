@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/Swirl"
+@import "../lick"
 
 SinOsc osc;
 220.0 => osc.freq;

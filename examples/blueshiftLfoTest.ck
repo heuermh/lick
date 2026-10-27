@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Blueshift"
+@import "../lick"
 
 
 Blueshift blueshift => blackhole;

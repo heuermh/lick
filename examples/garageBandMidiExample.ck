@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/midi/GarageBandMidi"
+@import "../lick"
 
 // first open a network MIDI session to GarageBand app on iPad/iPhone
 GarageBandMidi garageBand;

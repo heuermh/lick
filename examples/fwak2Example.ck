@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
-@import "../lick/kick/Fwak2"
+@import "../lick"
 
 Fwak2 fwak2 => dac;
 

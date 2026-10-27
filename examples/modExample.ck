@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/fn/Mod"
+@import "../lick"
 
 Mod.create(1) @=> Mod mod1;
 Mod.create(2) @=> Mod mod2;

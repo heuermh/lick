@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Tricoder"
-@import "../lick/interval/Intervals"
+@import "../lick"
 
 Tricoder tricoder;
 

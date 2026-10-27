@@ -1,5 +1,3 @@
-@import "../lick/dist/Bezier"
-@import "../lick/dist/Offset"
 /*
 
     LiCK  Library for ChucK.
@@ -21,6 +19,9 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+
+@import "../lick"
+
 
 SinOsc sin => Offset offset => Bezier bezier => dac;
 

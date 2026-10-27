@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/StereoDelay"
+@import "../lick"
 
 StereoDelay d;
 

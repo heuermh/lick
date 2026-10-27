@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Reverse"
+@import "../lick"
 
 Reverse.create(2000::ms) @=> Reverse reverse;
 

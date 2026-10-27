@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/osc/EuclidOsc"
+@import "../lick"
 
 class Dump extends IntIntIntIntProcedure
 {

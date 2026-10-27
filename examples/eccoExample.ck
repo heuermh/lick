@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Ecco"
+@import "../lick"
 
 TimeSignature.common(110) @=> TimeSignature ts;
 Ecco.even(ts) @=> Ecco ecco;

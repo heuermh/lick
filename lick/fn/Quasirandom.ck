@@ -20,6 +20,9 @@
 
 */
 
+@import "Chance.ck"
+
+
 public class Quasirandom extends Chance
 {
     -1 => int n;

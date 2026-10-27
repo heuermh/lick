@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/snare/Czh"
+@import "../lick"
 
 
 Czh czh => dac;

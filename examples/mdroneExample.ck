@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/lfo/Lfo"
-@import "../lick/synth/Mdrone"
+@import "../lick"
 
 Mdrone md => dac;
 

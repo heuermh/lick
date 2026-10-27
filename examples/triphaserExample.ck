@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/effect/Triphaser"
-@import "../lick/interval/Intervals"
+@import "../lick"
 
 adc => Triphaser triphaser => dac;
 

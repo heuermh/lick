@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/NanoPad"
-@import "../lick/drum/RolandTr66"
+@import "../lick"
 
 NanoPad nanoPad;
 RolandTr66 rolandTr66;

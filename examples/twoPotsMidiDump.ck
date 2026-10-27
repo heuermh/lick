@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/midi/TwoPotsMidi"
+@import "../lick"
 
 class Dump extends IntProcedure
 {

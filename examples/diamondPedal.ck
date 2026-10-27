@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/delay/FeedbackMachine"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 
 adc => FeedbackMachine fm => dac;

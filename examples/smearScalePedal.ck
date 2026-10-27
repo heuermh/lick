@@ -20,11 +20,7 @@
 
 */
 
-@import "../lick/delay/Smear"
-@import "../lick/device/StompKeyboard"
-@import "../lick/interpolate/Constrain"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
+@import "../lick"
 
 0 => int interval;
 440.0 => float root;

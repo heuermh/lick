@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/analysis/EnvelopeTrigger"
+@import "../lick"
 
 EnvelopeTrigger trigger;
 

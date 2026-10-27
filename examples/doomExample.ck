@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/fn/Doom"
+@import "../lick"
 
 
 Doom doom1;

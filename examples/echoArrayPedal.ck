@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/EchoArray"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 EchoArray echoArray;
 

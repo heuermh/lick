@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Ecco"
+@import "../lick"
 
 TimeSignature.common(80) @=> TimeSignature ts;
 Ecco.triplet(ts) @=> Ecco ecco;

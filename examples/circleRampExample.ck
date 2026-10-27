@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scales"
-@import "../lick/synth/CircleRamp"
+@import "../lick"
 
 
 CircleRamp circle => dac;

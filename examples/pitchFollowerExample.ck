@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/analysis/PitchFollower"
+@import "../lick"
 
 PitchFollower pitchFollower;
 

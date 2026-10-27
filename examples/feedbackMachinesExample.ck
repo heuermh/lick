@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/delay/FeedbackMachine"
-@import "../lick/delay/FeedbackMachines"
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
+@import "../lick"
 
 BeeThree bt;
 bt.noteOff(1.0);

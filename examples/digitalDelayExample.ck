@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/DigitalDelay"
+@import "../lick"
 
 
 adc => DigitalDelay delay => dac;

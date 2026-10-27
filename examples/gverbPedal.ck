@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/delay/FeedbackMachine"
-@import "../lick/delay/FeedbackMachines"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 GVerb gverb;
 

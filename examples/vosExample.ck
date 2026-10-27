@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/synth/VoiceOfSaturn"
+@import "../lick"
 
 VoiceOfSaturn vos;
 vos.osc1Pitch(80.0);

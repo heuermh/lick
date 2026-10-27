@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/drum/RolandTr909"
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Nyc"
+@import "../lick"
 
 RolandTr909 rolandTr909;
 

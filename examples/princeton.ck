@@ -20,11 +20,7 @@
 
 */
 
-@import "../lick/effect/AnalogDelay"
-@import "../lick/effect/Tremolo"
-@import "../lick/ladspa/caps/Amp"
-@import "../lick/ladspa/caps/Cabinet"
-@import "../lick/ladspa/caps/NoiseGate"
+@import "../lick"
 
 adc => NoiseGate noiseGate => Tremolo tremolo => AnalogDelay delay => Amp amp => Cabinet cabinet => GVerb gverb => dac;
 

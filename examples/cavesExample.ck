@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Caves"
+@import "../lick"
 
 
 adc => Caves caves => dac;

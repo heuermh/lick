@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/delay/Disaster"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 
 adc => Disaster disaster => dac;

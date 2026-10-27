@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Hall"
+@import "../lick"
 
 adc => Hall hall => dac;
 

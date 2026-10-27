@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/TimeModulator"
+@import "../lick"
 
 adc => TimeModulator tm => dac;
 

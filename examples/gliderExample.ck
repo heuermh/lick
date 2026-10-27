@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Glider"
+@import "../lick"
 
 adc => Glider glider => dac;
 

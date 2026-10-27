@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/synth/Poly"
+@import "../lick"
 
 Poly poly;
 

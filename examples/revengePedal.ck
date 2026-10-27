@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Revenge"
+@import "../lick"
 
 adc => Revenge rev => dac;
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/RolandA49"
-@import "../lick/synth/CircleRamp"
+@import "../lick"
 
 CircleRamp circleRamp => dac;
 

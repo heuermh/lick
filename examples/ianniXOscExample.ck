@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/osc/IanniXOsc"
+@import "../lick"
 
 class Dump extends Procedure
 {

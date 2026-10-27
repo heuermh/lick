@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Cee"
+@import "../lick"
 
 
 SawOsc saw;

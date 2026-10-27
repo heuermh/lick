@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/midi/TwoPotsMidi"
-@import "../lick/synth/Poly"
+@import "../lick"
 
 Poly poly;
 

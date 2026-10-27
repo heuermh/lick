@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
-@import "../lick/midi/MeeBlipMidi"
+@import "../lick"
 
 MeeBlipMidi meeBlip;
 meeBlip.open(1);

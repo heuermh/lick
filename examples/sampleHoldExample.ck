@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/lfo/SampleHold"
+@import "../lick"
 
 Noise n => SampleHold sh => blackhole;
 

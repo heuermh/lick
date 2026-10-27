@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/drum/BigMono"
-@import "../lick/osc/EuclidOsc"
+@import "../lick"
 			      
 	 
 BigMono bigMono;

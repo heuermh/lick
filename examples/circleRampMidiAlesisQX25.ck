@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/device/AlesisQX25"
-@import "../lick/ladspa/caps/Saturate"
-@import "../lick/ladspa/tap/TubeWarmth"
-@import "../lick/synth/CircleRamp"
+@import "../lick"
 
 
 CircleRamp circleRamp => Saturate saturate => TubeWarmth tubeWarmth => dac;

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/dist/Bitr"
-@import "../lick/lfo/Lfo"
+@import "../lick"
 
 
 Bitr bitr;

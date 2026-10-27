@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/effect/Harmonizers"
-@import "../lick/interval/Chords"
+@import "../lick"
 
 
 Chords.majorTriad(220.0) @=> Chord majorTriad;

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/MotelSix"
+@import "../lick"
 
 SinOsc sin => MotelSix six => dac;
 

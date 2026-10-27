@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Verb"
+@import "../lick"
 
 adc => Verb verb => dac;
 

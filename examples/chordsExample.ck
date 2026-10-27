@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/interval/Chords"
+@import "../lick"
 
 
 BeeThree bt => dac;

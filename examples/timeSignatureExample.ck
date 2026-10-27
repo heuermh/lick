@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
+@import "../lick"
 
 TimeSignature.common(120) @=> TimeSignature t;
 

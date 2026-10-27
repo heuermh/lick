@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/LellUds"
+@import "../lick"
 
 LellUds lellUds;
 lellUds.demo();

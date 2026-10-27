@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/midi/TwoPotsMidi"
+@import "../lick"
 
 TriOsc tri1 => dac;
 TriOsc tri2 => dac;

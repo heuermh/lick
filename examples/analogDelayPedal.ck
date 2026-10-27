@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/AnalogDelay"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 
 AnalogDelay delay;

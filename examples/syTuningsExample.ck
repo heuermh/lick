@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/tuning/SYTunings"
+@import "../lick"
 
 SYTunings syTunings;
 

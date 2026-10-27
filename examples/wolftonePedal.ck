@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Wolftone"
+@import "../lick"
 
 adc => Wolftone wolftone => dac;
 

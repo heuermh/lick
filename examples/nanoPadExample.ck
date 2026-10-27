@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/NanoPad"
+@import "../lick"
 
 class Dump extends IntProcedure
 {

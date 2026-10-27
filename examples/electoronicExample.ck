@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Electoronic"
+@import "../lick"
 
 TimeSignature.common(110) @=> TimeSignature ts;
 Electoronic.create(ts) @=> Electoronic electoronic;

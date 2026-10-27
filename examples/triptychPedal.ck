@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Triptych"
+@import "../lick"
 
 Triptych triptych;
 

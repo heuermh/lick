@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Masa"
+@import "../lick"
 
 Masa masa;
 

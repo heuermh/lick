@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Reverse"
+@import "../lick"
 
 adc => Reverse reverse => dac;
 

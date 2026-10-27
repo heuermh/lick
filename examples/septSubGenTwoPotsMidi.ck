@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
-@import "../lick/midi/TwoPotsMidi"
-@import "../lick/synth/SeptSubGen"
+@import "../lick"
 
 1::second => now;
 

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/fm/Fm"
+@import "../lick"
 
 Fm fm => dac;
 

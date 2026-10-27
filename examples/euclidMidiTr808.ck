@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/drum/RolandTr808"
-@import "../lick/midi/EuclidMidi"
+@import "../lick"
 
 RolandTr808 tr808;
 IntIntProcedure noop;

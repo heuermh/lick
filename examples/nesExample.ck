@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/Nes"
+@import "../lick"
 
 class Msg extends Procedure
 {

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/MotelSix"
+@import "../lick"
 
 MotelSix six;
 

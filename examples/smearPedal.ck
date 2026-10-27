@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/delay/Smear"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 8 => int z;
 0.8 => float m;

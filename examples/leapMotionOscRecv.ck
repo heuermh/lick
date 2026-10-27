@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/osc/LeapMotionOsc"
+@import "../lick"
 
 // receive OSC data sent by Leap Motion
 

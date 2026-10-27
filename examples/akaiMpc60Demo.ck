@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/AkaiMpc60"
+@import "../lick"
 
 
 AkaiMpc60 akaiMpc60;

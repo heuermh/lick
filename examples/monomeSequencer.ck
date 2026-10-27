@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/Monome"
-@import "../lick/drum/RolandTr909"
-@import "../lick/sample/Sample"
+@import "../lick"
 
 class MonomeSequencer extends Monome
 {

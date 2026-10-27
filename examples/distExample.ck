@@ -20,17 +20,7 @@
 
 */
 
-@import "../lick/dist/AtanDist"
-@import "../lick/dist/Clip"
-@import "../lick/dist/Dist"
-@import "../lick/dist/FrostBurnDist"
-@import "../lick/dist/KijjazDist"
-@import "../lick/dist/KijjazDist2"
-@import "../lick/dist/KijjazDist3"
-@import "../lick/dist/KijjazDist4"
-@import "../lick/dist/RibbonDist"
-@import "../lick/dist/TanhDist"
-@import "../lick/duration/TimeSignature"
+@import "../lick"
 
 
 TimeSignature.common(200) @=> TimeSignature t;

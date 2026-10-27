@@ -20,13 +20,7 @@
 
 */
 
-@import "../lick/arp/Arpeggiators"
-@import "../lick/delay/SinTrem"
-@import "../lick/dist/Dist"
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scale"
-@import "../lick/interval/Scales"
-@import "../lick/loop/LoopBuilder"
+@import "../lick"
 
 TimeSignature.common(160) @=> TimeSignature t;
 

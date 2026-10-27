@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/fn/Procedure"
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
-@import "../lick/loop/Loops"
+@import "../lick"
 
 4 => int voices;
 

@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/PinkDelay"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 PinkDelay delay;
 

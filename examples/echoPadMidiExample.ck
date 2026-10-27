@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/midi/EchoPadMidi"
+@import "../lick"
 
 // first open a network MIDI session to EchoPad app on iPad/iPhone
 EchoPadMidi echoPad;

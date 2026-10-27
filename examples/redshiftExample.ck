@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Redshift"
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
+@import "../lick"
 
 TimeSignature.common(280) @=> TimeSignature t;
 

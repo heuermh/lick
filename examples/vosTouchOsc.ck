@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/osc/TouchOscServer"
-@import "../lick/synth/VoiceOfSaturn"
+@import "../lick"
 
 80.0 => float minPitch;
 4200.0 => float maxPitch;

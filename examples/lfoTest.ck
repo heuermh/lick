@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/lfo/Lfo"
+@import "../lick"
 
 Lfo lfo => blackhole;
 

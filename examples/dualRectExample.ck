@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/DualRect"
+@import "../lick"
 
 SinOsc lfo0;
 SinOsc lfo1;

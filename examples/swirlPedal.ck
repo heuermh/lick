@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/delay/Swirl"
-@import "../lick/device/StompKeyboard"
+@import "../lick"
 
 SinOsc lfo0;
 0.3 => lfo0.freq;

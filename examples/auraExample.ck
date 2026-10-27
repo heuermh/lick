@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Aura"
+@import "../lick"
 
 
 adc => Aura aura => dac;

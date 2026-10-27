@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Scales"
-@import "../lick/kick/Boom"
+@import "../lick"
 
 
 Boom boom => dac;

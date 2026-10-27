@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Overcome"
+@import "../lick"
 
 adc => Overcome overcome => dac;
 

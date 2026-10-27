@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/drum/AkaiMpc60"
-@import "../lick/duration/TimeSignature"
-@import "../lick/effect/Ecco"
+@import "../lick"
 
 
 <<<"demo">>>;

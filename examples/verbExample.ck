@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Verb"
+@import "../lick"
 
 adc => Verb verb => dac;
 

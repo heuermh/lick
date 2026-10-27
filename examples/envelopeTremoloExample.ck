@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/EnvelopeTremolo"
+@import "../lick"
 
 EnvelopeTremolo envelopeTremolo;
 

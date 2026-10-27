@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/Mouse"
-@import "../lick/synth/VoiceOfSaturn"
+@import "../lick"
 
 VoiceOfSaturn vos;
 vos.master => dac;

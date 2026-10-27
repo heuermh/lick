@@ -1,6 +1,3 @@
-@import "../lick/dist/WaveShaper"
-@import "../lick/fn/FloatFunction"
-@import "../lick/dist/KneeClip"
 /*
 
     LiCK  Library for ChucK.

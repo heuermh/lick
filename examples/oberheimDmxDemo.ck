@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/OberheimDmx"
+@import "../lick"
 
 OberheimDmx oberheimDmx;
 oberheimDmx.demo();

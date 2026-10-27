@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Foldback"
+@import "../lick"
 
 adc => Foldback f => dac;
 

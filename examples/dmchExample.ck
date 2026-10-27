@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/snare/Dmch"
+@import "../lick"
 
 
 

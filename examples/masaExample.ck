@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Masa"
+@import "../lick"
 
 SawOsc saw;
 440.0 => saw.freq;

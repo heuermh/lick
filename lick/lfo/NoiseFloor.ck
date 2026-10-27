@@ -20,6 +20,8 @@
 
 */
 
+@import "Slew.ck"
+
 public class NoiseFloor extends Slew
 {
     float _noiseFloor;

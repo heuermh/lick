@@ -1,7 +1,3 @@
-@import "../lick/fn/QuasirandomWalk"
-@import "../lick/fn/Chance"
-@import "../lick/fn/Quasirandom"
-@import "../lick/fn/Chance"
 /*
 
     LiCK  Library for ChucK.
@@ -23,6 +19,9 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+
+@import "../lick"
+
 
 Chance chance;
 Quasirandom quasirandom;

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/Controller128"
-@import "../lick/drum/RolandTr808"
+@import "../lick"
 
 
 RolandTr808 tr808;

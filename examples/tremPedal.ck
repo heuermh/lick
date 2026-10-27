@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/delay/Trem"
-@import "../lick/device/StompKeyboard"
-@import "../lick/duration/TimeSignature"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 TimeSignature.common(98) @=> TimeSignature ts;
 

@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/RolandA49"
+@import "../lick"
 
 class KeyOn extends IntIntProcedure
 {

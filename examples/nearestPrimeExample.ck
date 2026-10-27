@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/fn/NearestPrime"
+@import "../lick"
 
 NearestPrime np;
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/OilCan"
+@import "../lick"
 
 OilCan oilCan;
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/effect/CrossOver3"
-@import "../lick/effect/DigitalDelay"
+@import "../lick"
 
 
 CrossOver3 crossOver;

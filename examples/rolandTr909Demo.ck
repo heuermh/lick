@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/RolandTr909"
+@import "../lick"
 
 RolandTr909 rolandTr909;
 rolandTr909.demo();

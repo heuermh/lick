@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Vibrato"
+@import "../lick"
 
 adc => Vibrato vibrato => dac;
 

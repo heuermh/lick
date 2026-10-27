@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/delay/FeedbackMachine"
+@import "../lick"
 
 FeedbackMachine fm;
 

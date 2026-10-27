@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/kick/Duff"
+@import "../lick"
 
 Duff duff => dac;
 

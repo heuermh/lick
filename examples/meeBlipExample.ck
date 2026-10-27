@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/sim/MeeBlip"
+@import "../lick"
 
 MeeBlip meeBlip;
 meeBlip.open(0);

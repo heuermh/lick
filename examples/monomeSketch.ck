@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/device/Monome"
+@import "../lick"
 
 class MonomeSketch extends Monome
 {

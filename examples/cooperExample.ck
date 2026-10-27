@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Cooper"
+@import "../lick"
 
 
 adc => Cooper cooper => dac;

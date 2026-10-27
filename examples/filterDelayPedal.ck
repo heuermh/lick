@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/FilterDelay"
+@import "../lick"
 
 adc => FilterDelay filterDelay => dac;
 

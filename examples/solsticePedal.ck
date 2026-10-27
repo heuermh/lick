@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Solstice"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 adc => Solstice solstice => dac;
 

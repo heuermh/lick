@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/interval/Chords"
-@import "../lick/midi/AnimoogMidi"
+@import "../lick"
 
 
 // first open a network MIDI session to Animoog app on iPad/iPhone

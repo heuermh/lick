@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Presence"
+@import "../lick"
 
 adc => Presence presence => dac;
 

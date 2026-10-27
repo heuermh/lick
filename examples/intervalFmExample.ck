@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/fm/IntervalFm"
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
+@import "../lick"
 
 IntervalFm intervalFm => dac;
 

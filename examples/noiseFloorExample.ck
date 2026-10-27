@@ -1,5 +1,3 @@
-@import "../lick/lfo/Slew"
-@import "../lick/lfo/NoiseFloor"
 /*
 
     LiCK  Library for ChucK.
@@ -21,6 +19,9 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+
+@import "../lick"
+
 
 Noise noise => dac.left;
 noise => NoiseFloor noiseFloor => dac.right;

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/analysis/PitchFollower"
-@import "../lick/effect/Effect"
+@import "../lick"
 
 
 class OctavesDown extends FloatProcedure

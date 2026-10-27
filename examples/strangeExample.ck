@@ -20,10 +20,7 @@
 
 */
 
-@import "../lick/duration/TimeSignature"
-@import "../lick/interval/Chord"
-@import "../lick/interval/Chords"
-@import "../lick/synth/Strange"
+@import "../lick"
 
 Strange strange => dac;
 

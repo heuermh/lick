@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/interpolate/Interpolations"
+@import "../lick"
 
 
 Interpolations.circularIn() @=> Interpolation in;

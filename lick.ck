@@ -66,6 +66,8 @@
 @import "lick/fn/IntSupplier.ck"
 @import "lick/fn/Predicate.ck"
 @import "lick/fn/Procedure.ck"
+@import "lick/fn/Quasirandom.ck"
+@import "lick/fn/QuasirandomWalk.ck"
 @import "lick/fn/QuaternaryFunction.ck"
 @import "lick/fn/QuaternaryPredicate.ck"
 @import "lick/fn/Supplier.ck"
@@ -371,6 +373,7 @@
 
 // dist stuff, package dist
 @import "lick/dist/AtanDist.ck"
+@import "lick/dist/Bezier.ck"
 @import "lick/dist/Bitr.ck"
 @import "lick/dist/BucketBrigade.ck"
 @import "lick/dist/Clip.ck"
@@ -385,6 +388,7 @@
 @import "lick/dist/KijjazDist2.ck"
 @import "lick/dist/KijjazDist3.ck"
 @import "lick/dist/KijjazDist4.ck"
+@import "lick/dist/KneeClip.ck"
 @import "lick/dist/Offset.ck"
 @import "lick/dist/Phase.ck"
 @import "lick/dist/RibbonDist.ck"
@@ -406,6 +410,7 @@
 // lfo stuff, package lfo
 @import "lick/lfo/Hyper.ck"
 @import "lick/lfo/Lfo.ck"
+@import "lick/lfo/NoiseFloor.ck"
 @import "lick/lfo/Quad.ck"
 @import "lick/lfo/SampleHold.ck"
 @import "lick/lfo/SlewStep.ck"
@@ -518,6 +523,9 @@
 @import "lick/delay/FeedbackMachine.ck"
 @import "lick/delay/FeedbackMachines.ck"
 @import "lick/delay/MonoDelay.ck"
+@import "lick/delay/MonoInChorus6.ck"
+@import "lick/delay/MonoInChorus60.ck"
+@import "lick/delay/MonoInChorus6I.ck"
 @import "lick/delay/ScaleSmear.ck"
 @import "lick/delay/SinTrem.ck"
 @import "lick/delay/Smear.ck"
@@ -531,6 +539,9 @@
 
 // synth/osc, package synth
 @import "lick/synth/Banks.ck"
+@import "lick/synth/BassDelay.ck"
+@import "lick/synth/BassDelay2.ck"
+@import "lick/synth/BassDelay3.ck"
 @import "lick/synth/CircleRamp.ck"
 @import "lick/synth/DoublePulse.ck"
 @import "lick/synth/Dream.ck"
@@ -578,7 +589,7 @@
 @import "lick/fm/IntervalFm.ck"
 @import "lick/fm/SelfFm.ck"
 
-/* Don't include classes with optional dependencies on default import
+/* Don't include classes with optional dependencies on default import */
 // depends on LADSPA chugin, package ladspa
 @import "lick/ladspa/Ladspa.ck"
 
@@ -616,4 +627,4 @@
 
 // RubberBand plugins, package ladspa.rubberband
 @import "lick/ladspa/rubberband/RubberBand.ck"
-*/
+

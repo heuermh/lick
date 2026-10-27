@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/OilCan"
+@import "../lick"
 
 adc => OilCan oilCan => dac.chan(0);
 

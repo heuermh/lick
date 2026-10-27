@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/AdsrTremolo"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 
 AdsrTremolo adsrTremolo;

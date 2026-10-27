@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Ghost"
+@import "../lick"
 
 Ghost ghost;
 

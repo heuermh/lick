@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Woosh"
+@import "../lick"
 
 adc => Woosh woosh => dac;
 

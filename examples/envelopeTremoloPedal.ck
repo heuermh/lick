@@ -20,9 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/EnvelopeTremolo"
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 EnvelopeTremolo envelopeTremolo;
 

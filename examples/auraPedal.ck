@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Aura"
+@import "../lick"
 
 
 Aura aura;

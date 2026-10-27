@@ -19,12 +19,7 @@
 
 */
 
-@import "../lick/analysis/SigmuGainFollower"
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/DigitalDelay"
-@import "../lick/effect/Tremolo"
-@import "../lick/ladspa/caps/Amp"
-@import "../lick/ladspa/caps/Cabinet"
+@import "../lick"
 
 adc => Tremolo tremolo => DigitalDelay delay => Amp amp => Cabinet cabinet => GVerb gverb => dac;
 

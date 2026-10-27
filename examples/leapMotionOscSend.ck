@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/interpolate/Constrain"
+@import "../lick"
 
 // simulate OSC data sent by LeapMotion
 

@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Mesmerizer"
+@import "../lick"
 
 adc => Mesmerizer mesmerizer => dac;
 

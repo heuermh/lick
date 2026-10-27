@@ -20,8 +20,7 @@
 
 */
 
-@import "../lick/device/StompKeyboard"
-@import "../lick/effect/Mary"
+@import "../lick"
 
 adc => Mary mary => dac;
 

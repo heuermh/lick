@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/lfo/Hyper"
+@import "../lick"
 
 Hyper hyper => blackhole;
 

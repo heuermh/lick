@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Prime"
+@import "../lick"
 
 adc => Prime prime => dac;
 

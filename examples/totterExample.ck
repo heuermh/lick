@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/effect/Totter"
+@import "../lick"
 
 Totter totter;
 adc => totter => dac;

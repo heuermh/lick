@@ -20,7 +20,7 @@
 
 */
 
-@import "../lick/drum/CasioSa10"
+@import "../lick"
 
 
 CasioSa10 casioSa10;
