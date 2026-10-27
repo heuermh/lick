@@ -23,6 +23,8 @@
 // approximation of supersaw, coefficients from Giulioz
 // https://www.youtube.com/watch?v=XM_q5T7wTpQ
 
+@import "../effect/Mixer.ck"
+
 public class GiuliozSupersaw extends Chugraph
 {
     SawOsc saw1;

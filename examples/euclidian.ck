@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 fun Pattern euclidian(int steps, int pulses)
 {
     if (steps < 1)

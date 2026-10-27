@@ -1,3 +1,5 @@
+@import "../lick/dist/Bezier"
+@import "../lick/dist/Offset"
 /*
 
     LiCK  Library for ChucK.

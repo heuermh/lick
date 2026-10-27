@@ -1,3 +1,6 @@
+@import "../lick/dist/WaveShaper"
+@import "../lick/fn/FloatFunction"
+@import "../lick/dist/KneeClip"
 /*
 
     LiCK  Library for ChucK.
@@ -19,6 +22,8 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+
+@import "../lick"
 
 SinOsc osc => KneeClip kneeClip => dac;
 

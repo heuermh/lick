@@ -1,3 +1,5 @@
+@import "../lick/lfo/Slew"
+@import "../lick/lfo/NoiseFloor"
 /*
 
     LiCK  Library for ChucK.

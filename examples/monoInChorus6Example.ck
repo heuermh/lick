@@ -1,3 +1,4 @@
+@import "../lick/delay/MonoInChorus6"
 /*
 
     LiCK  Library for ChucK.
@@ -19,6 +20,8 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+
+@import "../lick"
 
 MonoInChorus6 chorus;
 chorus.outputL => dac.left;

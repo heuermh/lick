@@ -1,3 +1,6 @@
+@import "../lick/interval/Chords"
+@import "../lick/interval/Chord"
+@import "../lick/delay/MonoInChorus6I"
 /*
 
     LiCK  Library for ChucK.

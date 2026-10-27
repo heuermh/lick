@@ -1,3 +1,4 @@
+@import "../lick/lfo/Slew"
 /*
 
     LiCK  Library for ChucK.
