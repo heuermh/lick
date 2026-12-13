@@ -22,6 +22,8 @@
 
 StrangeChorus chorus => dac;
 
+16.0 => chorus.resonance;
+
 TimeSignature.common(110) @=> TimeSignature t;
 
 261.6256 => float c;

@@ -22,6 +22,8 @@
 
 Strange strange => dac;
 
+16.0 => strange.resonance;
+
 TimeSignature.common(110) @=> TimeSignature t;
 
 261.6256 => float c;
