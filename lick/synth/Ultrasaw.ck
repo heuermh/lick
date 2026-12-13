@@ -27,6 +27,9 @@
 
 public class Ultrasaw extends Chugraph
 {
+    // phase ramps 0.0 to 1.0 at freq, shared by all three saws
+    Phasor _phasor;
+
     SawOsc _saw;
     SawOsc _phasedSaw1; // phase LFO fixed at 1.0 Hz
     SawOsc _phasedSaw2; // phase LFO variable between 0.1 Hz and 10.0 Hz
@@ -35,6 +38,8 @@ public class Ultrasaw extends Chugraph
     SinOsc _lfo2;
 
     ADSR adsr;
+    Gain _phase1;
+    Gain _phase2;
     Gain _phasedMix;
     Gain _mix;
 
@@ -43,21 +48,26 @@ public class Ultrasaw extends Chugraph
     float _lfoRate;
 
     {
-        _saw => _mix => adsr => outlet;
-        _phasedSaw1 => _phasedMix => _mix;
-        _phasedSaw2 => _phasedMix;
+        _phasor => _saw => _mix => adsr => outlet;
+        _phasor => _phase1 => _phasedSaw1 => _phasedMix => _mix;
+        _phasor => _phase2 => _phasedSaw2 => _phasedMix;
 
-        _lfo1 => _phasedSaw1;
-        _lfo2 => _phasedSaw2;
+        _lfo1 => _phase1;
+        _lfo2 => _phase2;
 
         // sync phase to input
+        _saw.sync(1);
         _phasedSaw1.sync(1);
         _phasedSaw2.sync(1);
+
+        // LFOs swing the phase +/- half a cycle
+        0.5f => _lfo1.gain;
+        0.5f => _lfo2.gain;
 
         0.5f => _phasedSaw1.gain;
         0.5f => _phasedSaw2.gain;
 
-        1.0f => _phasedSaw1.freq;
+        1.0f => _lfo1.freq;
 
         220.0f => freq;
         1.0f => amount;
@@ -74,9 +84,7 @@ public class Ultrasaw extends Chugraph
     fun float freq(float f)
     {
         f => _freq;
-        f => _saw.freq;
-        f => _phasedSaw1.freq;
-        f => _phasedSaw2.freq;
+        f => _phasor.freq;
         return f;
     }
 
@@ -88,7 +96,7 @@ public class Ultrasaw extends Chugraph
     fun float lfoRate(float f)
     {
         f => _lfoRate;
-        f => _phasedSaw1.freq;
+        f => _lfo2.freq;
         return f;
     }
 
@@ -116,8 +124,6 @@ public class Ultrasaw extends Chugraph
 
     fun void resetPhase()
     {
-        0.0f => _saw.phase;
-        0.0f => _phasedSaw1.phase;
-        0.0f => _phasedSaw2.phase;
+        0.0f => _phasor.phase;
     }
 }
