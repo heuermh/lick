@@ -36,32 +36,37 @@ class Play extends FloatProcedure
 }
 
 261.6256 => float c;
-440.0 => float a;
+110.0 => float a;
 
 Play play;
-Chords.majorTriad(c, "C") @=> Chord c_maj;
-Chords.minorTriad(a, "A") @=> Chord a_min;
+Chords.majorSixth(c, "C") @=> Chord c_maj;
+Chords.minorNinth(a, "A") @=> Chord a_min;
 
 2::second => now;
 
+CoinFlip coinFlip;
+
 while (true)
 {
-    Math.random2f(0.1f, 10.0f) => float lfoRate;
+    1.0f => float lfoRate;
+    if (coinFlip.test()) {
+       Math.random2f(1.0f, 10.0f) => lfoRate;
+    }
+    else {
+       Math.random2f(0.1f, 1.0f) => lfoRate;
+    }
     lfoRate => saw.lfoRate;
 
-    Math.random2f(0.1f, 1.0f) => float amount;
+    Math.random2f(0.7f, 1.0f) => float amount;
     amount => saw.amount;
 
     <<<"lfoRate", lfoRate, "amount", amount>>>;
 
-    for (0 => int i; i < 2; i++)
-    {
-        <<<c_maj.symbol>>>;
-        c_maj.forEach(play);
+    <<<c_maj.symbol>>>;
+    c_maj.forEach(play);
 
-        <<<a_min.symbol>>>;
-        a_min.forEach(play);
-    }
+    <<<a_min.symbol>>>;
+    a_min.forEach(play);
 }
 
 play.run(c_maj.root);
