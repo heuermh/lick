@@ -566,6 +566,7 @@ Machine.add(path + "lick/synth/VoiceOfSaturn.ck");
 Machine.add(path + "lick/synth/Wrapper.ck");
 Machine.add(path + "lick/synth/GiuliozSupersaw.ck");
 Machine.add(path + "lick/synth/SzaboSupersaw.ck");
+Machine.add(path + "lick/synth/Ultrasaw.ck");
 
 // kick/bass drum synthesis, package kick
 Machine.add(path + "lick/kick/Boom.ck");
