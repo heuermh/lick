@@ -109,6 +109,10 @@ public class Ultrasaw extends Chugraph
     {
         f => _amount;
         f => _phasedMix.gain;
+
+        // average power is 1 + amount^2, keep loudness constant
+        1.0 / Math.sqrt(1.0 + f * f) => _mix.gain;
+
         return f;
     }
 
