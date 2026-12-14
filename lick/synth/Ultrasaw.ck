@@ -40,6 +40,11 @@ public class Ultrasaw extends Chugraph
     ADSR adsr;
     Gain _phase1;
     Gain _phase2;
+
+    // wrap phase to 0.0 to 1.0, SawOsc sync(1) only subtracts 1.0 once and does not wrap negative phase
+    Phasor _wrap1;
+    Phasor _wrap2;
+
     Gain _phasedMix;
     Gain _mix;
 
@@ -49,8 +54,8 @@ public class Ultrasaw extends Chugraph
 
     {
         _phasor => _saw => _mix => adsr => outlet;
-        _phasor => _phase1 => _phasedSaw1 => _phasedMix => _mix;
-        _phasor => _phase2 => _phasedSaw2 => _phasedMix;
+        _phasor => _phase1 => _wrap1 => _phasedSaw1 => _phasedMix => _mix;
+        _phasor => _phase2 => _wrap2 => _phasedSaw2 => _phasedMix;
 
         _lfo1 => _phase1;
         _lfo2 => _phase2;
@@ -59,6 +64,8 @@ public class Ultrasaw extends Chugraph
         _saw.sync(1);
         _phasedSaw1.sync(1);
         _phasedSaw2.sync(1);
+        _wrap1.sync(1);
+        _wrap2.sync(1);
 
         // LFOs swing the phase +/- half a cycle
         0.5f => _lfo1.gain;
@@ -110,7 +117,7 @@ public class Ultrasaw extends Chugraph
         f => _amount;
         f => _phasedMix.gain;
 
-        // average power is 1 + amount^2, keep loudness constant
+        // keep loudness within ~2 dB of a plain saw, average power is 1 + amount^2 if the saws were uncorrelated
         1.0 / Math.sqrt(1.0 + f * f) => _mix.gain;
 
         return f;
