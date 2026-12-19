@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => FilterDelay filterDelay => dac;
 
 <<<"ready">>>;

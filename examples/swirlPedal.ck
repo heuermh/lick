@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SinOsc lfo0;
 0.3 => lfo0.freq;
 0.8 => lfo0.gain;

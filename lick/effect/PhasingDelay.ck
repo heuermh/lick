@@ -25,6 +25,10 @@
 // https://www.youtube.com/watch?v=LfxwJ0yZ1Vs
 //
 
+@import "DigitalDelay.ck"
+@import "AnalogDelay.ck"
+@import "LfoFeedback.ck"
+
 public class PhasingDelay extends LfoFeedback
 {
     AnalogDelay _dark;

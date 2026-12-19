@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 EchoArray echoArray;
 
 0.8 => echoArray.mix;

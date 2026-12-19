@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SinOsc osc => KneeClip kneeClip => dac;
 
 220.0 => osc.freq;

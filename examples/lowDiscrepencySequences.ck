@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Chance chance;
 Quasirandom quasirandom;
 QuasirandomWalk quasirandomWalk;

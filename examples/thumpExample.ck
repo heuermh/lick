@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Thump thump;
 
 thump => dac;

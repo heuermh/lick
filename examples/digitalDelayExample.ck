@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 adc => DigitalDelay delay => dac;
 
 600::ms => delay.max;

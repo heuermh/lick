@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 BossDr110 bossDr110;
 TimeSignature.common(106) @=> TimeSignature t;
 

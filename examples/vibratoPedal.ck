@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Vibrato vibrato => dac;
 
 0.9 => vibrato.mix;

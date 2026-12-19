@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 //SzaboSupersaw supersaw => ADSR adsr => dac;
 GiuliozSupersaw supersaw => ADSR adsr => dac;
 

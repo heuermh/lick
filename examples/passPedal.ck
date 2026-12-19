@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Pass pass => dac;
 
 pass.stop();

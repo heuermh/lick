@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 MeeBlip meeBlip;
 meeBlip.open(0);
 

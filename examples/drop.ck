@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 /*
 
    after a certian amount of time, drop the freq of pitshift from identity to some interval
@@ -27,6 +29,7 @@
    if volume drops below a cutoff, reset timer
 
  */
+
 
 class GainReset extends FloatProcedure
 {

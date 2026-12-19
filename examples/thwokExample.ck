@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Thwok thwok;
 
 thwok => dac;

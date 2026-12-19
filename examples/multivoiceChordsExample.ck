@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 4 => int voices;
 
 Gain gain => dac;

@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Impulse impulse => dac;
 (10::second / 1::samp) $ int => int j;
 

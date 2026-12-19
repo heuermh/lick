@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Scape scape;
 
 scape.about();

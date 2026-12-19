@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Hat hat => dac;
 
 0.8 => hat.gain;

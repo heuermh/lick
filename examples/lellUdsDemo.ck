@@ -20,5 +20,7 @@
 
 */
 
+@import "../lick"
+
 LellUds lellUds;
 lellUds.demo();

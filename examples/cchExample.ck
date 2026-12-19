@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Cch cch => dac;
 
 TimeSignature.common(110) @=> TimeSignature ts;

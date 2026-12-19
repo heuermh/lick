@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class Dump extends IntProcedure
 {
     "dump" => string name;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Snare snare => dac;
 
 TimeSignature.common(110) @=> TimeSignature ts;

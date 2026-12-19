@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Slick slick => dac;
 
 slick.stop();

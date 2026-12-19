@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 CircleRamp circleRamp => dac;
 
 class KeyOn extends IntIntProcedure

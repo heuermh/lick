@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Boom boom;
 Duff duff;
 Thump thump;

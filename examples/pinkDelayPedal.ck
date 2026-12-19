@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 PinkDelay delay;
 
 class Toggle extends Procedure

@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+			      
+	 
 BigMono bigMono;
 IntIntProcedure noop;
 

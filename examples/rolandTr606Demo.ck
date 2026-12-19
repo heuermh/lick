@@ -20,5 +20,7 @@
 
 */
 
+@import "../lick"
+
 RolandTr606 rolandTr606;
 rolandTr606.demo();

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 BeeThree bt;
 bt.noteOff(1.0);
 

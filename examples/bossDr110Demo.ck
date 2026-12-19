@@ -20,5 +20,8 @@
 
 */
 
+@import "../lick"
+
+
 BossDr110 bossDr110;
 bossDr110.demo();

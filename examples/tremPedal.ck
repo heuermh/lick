@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 TimeSignature.common(98) @=> TimeSignature ts;
 
 1.0 => float depth;

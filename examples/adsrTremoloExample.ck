@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 AdsrTremolo adsrTremolo;
 
 1.0 => adsrTremolo.mix;

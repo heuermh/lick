@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Triptych triptych;
 
 0.8 => triptych.mix;

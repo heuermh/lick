@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 GVerb gverb;
 
 0.3 => float dry;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Nks ch => dac;
 Nks oh => dac;
 Twkz sn => dac;

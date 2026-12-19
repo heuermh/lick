@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Fwak2 fwak2 => dac;
 
 20.601 => float e;

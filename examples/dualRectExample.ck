@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SinOsc lfo0;
 SinOsc lfo1;
 

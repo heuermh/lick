@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Triptych triptych;
 adc => triptych => dac;
 

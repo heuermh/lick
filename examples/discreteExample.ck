@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Discrete discrete => dac;
 
 0.4 => discrete.mix;

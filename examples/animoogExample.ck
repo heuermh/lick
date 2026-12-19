@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Animoog animoog;
 animoog.open(0);
 

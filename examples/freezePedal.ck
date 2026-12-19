@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Freeze.create() @=> Freeze freeze;
 0.4 => freeze.mix;
 

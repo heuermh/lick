@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 class OctavesDown extends FloatProcedure
 {
     SqrOsc @ osc1;

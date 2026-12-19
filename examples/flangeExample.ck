@@ -20,7 +20,10 @@
 
 */
 
-adc => Flange flange => dac;
+@import "../lick"
+
+
+adc => Blueshift flange => dac;
 
 0.8 => flange.mix;
 1.0 => flange.rate;

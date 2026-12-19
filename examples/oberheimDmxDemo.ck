@@ -20,5 +20,7 @@
 
 */
 
+@import "../lick"
+
 OberheimDmx oberheimDmx;
 oberheimDmx.demo();

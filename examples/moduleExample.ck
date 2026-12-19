@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class SinModule extends Module
 {
     SinOsc sin;

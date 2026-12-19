@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Tremolo tremolo => blackhole;
 
 /*

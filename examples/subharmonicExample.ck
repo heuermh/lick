@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class SubOsc
 {
     float freq;

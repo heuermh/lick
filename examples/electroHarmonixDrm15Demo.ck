@@ -20,5 +20,7 @@
 
 */
 
+@import "../lick"
+
 ElectroHarmonixDrm15 drm15;
 drm15.demo();

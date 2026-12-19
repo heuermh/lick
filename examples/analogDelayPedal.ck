@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 AnalogDelay delay;
 
 class Toggle extends Procedure

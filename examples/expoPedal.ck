@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Expo expo => dac;
 
 10 => int reps;

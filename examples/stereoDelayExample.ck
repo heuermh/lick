@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 StereoDelay d;
 
 200::ms => d.delayL.max;

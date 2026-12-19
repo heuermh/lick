@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Crush crush;
 
 5 => int bits;

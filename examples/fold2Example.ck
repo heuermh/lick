@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Fold2 f => dac;
 
 0.8 => f.gain;

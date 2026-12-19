@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 class Follower extends Chugen
 {
     SqrOsc @ osc1;

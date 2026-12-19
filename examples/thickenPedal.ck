@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Thicken thicken => dac;
 
 class Toggle extends Procedure

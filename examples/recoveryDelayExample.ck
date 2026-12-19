@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => RecoveryDelay recoveryDelay => dac;
 
 <<<"ready">>>;

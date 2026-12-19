@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => NoiseGate noiseGate => Tremolo tremolo => AnalogDelay delay => Amp amp => Cabinet cabinet => GVerb gverb => dac;
 
 -38.0 => noiseGate.open;

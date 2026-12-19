@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class MonomeTrigger extends Monome
 {
     16 => static int H;

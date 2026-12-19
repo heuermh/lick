@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Slick slick => dac;
 
 0.8 => slick.mix;

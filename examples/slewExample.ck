@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Noise noise => dac.left;
 noise => Slew slew => dac.right;
 

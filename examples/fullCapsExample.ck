@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 // full C*APS for electric guitar example, may bring CPU to its knees
 
 adc => NoiseGate noiseGate => ParametricEq eq => Saturate saturate => Amp amp => Cabinet cabinet => Scape scape => Plate plate => dac;

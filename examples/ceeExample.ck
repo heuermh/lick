@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 SawOsc saw;
 220.0 => saw.freq;
 

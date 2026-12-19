@@ -20,9 +20,12 @@
 
 */
 
+@import "../lick"
+
+
 BassDelay bd => dac;
 
-2::second => bd.max;
+// 2::second => bd.max;
 
 2.0 => bd.x;
 0.60 => bd.feedback;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 0 => int interval;
 440.0 => float root;
 Scales.majorBlues(root) @=> Scale scale;

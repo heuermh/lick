@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Drop drop => dac;
 
 class Toggle extends Procedure

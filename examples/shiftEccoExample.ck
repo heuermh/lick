@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 TimeSignature.common(110) @=> TimeSignature ts;
 ShiftEcco.create(ts) @=> ShiftEcco ecco;
 

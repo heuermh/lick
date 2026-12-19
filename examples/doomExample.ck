@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Doom doom1;
 Doom doom2;
 

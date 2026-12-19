@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 SinOsc sin => Offset offset => Bezier bezier => dac;
 
 440.0 => sin.freq;

@@ -20,5 +20,8 @@
 
 */
 
+@import "../lick"
+
+
 CasioSa10 casioSa10;
 casioSa10.demo();

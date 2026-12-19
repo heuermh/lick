@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 EnvelopeTremolo envelopeTremolo;
 
 envelopeTremolo.stop();

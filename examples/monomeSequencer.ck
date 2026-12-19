@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class MonomeSequencer extends Monome
 {
     16 => static int H;

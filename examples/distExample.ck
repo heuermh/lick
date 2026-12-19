@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 TimeSignature.common(200) @=> TimeSignature t;
 
 SinOsc sin => ADSR adsr;

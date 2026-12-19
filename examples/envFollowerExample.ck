@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => EnvelopeFollower env => blackhole;
 
 while (true)

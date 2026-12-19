@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 KorgMs20 korgMs20;
 korgMs20.demo();
 

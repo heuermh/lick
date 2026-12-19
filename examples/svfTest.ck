@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SVF svf => blackhole;
 
 <<<"ready">>>;

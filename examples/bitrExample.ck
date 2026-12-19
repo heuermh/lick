@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Bitr bitr;
 
 Lfo bitDepth => blackhole;

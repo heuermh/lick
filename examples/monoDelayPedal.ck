@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 MonoDelay d;
 Gain wet;
 Gain dry;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Poly poly;
 
 poly.outputL => LPF lpfL => dac.left;

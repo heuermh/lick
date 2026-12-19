@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Chew chew;
 
 chew.stop();

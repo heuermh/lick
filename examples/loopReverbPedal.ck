@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => LoopReverb loopReverb => dac;
 
 0.9 => loopReverb.mix;

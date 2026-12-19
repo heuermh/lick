@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Hat ch => dac;
 Hat oh => dac;
 Snare sn => dac;

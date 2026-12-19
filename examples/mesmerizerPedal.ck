@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Mesmerizer mesmerizer => dac;
 
 class Toggle extends Procedure

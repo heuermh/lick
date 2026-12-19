@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 TimeSignature.common(110) @=> TimeSignature ts;
 Ecco.even(ts) @=> Ecco ecco;
 

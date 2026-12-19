@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 StrangeChorus chorus => dac;
 
 16.0 => chorus.resonance;

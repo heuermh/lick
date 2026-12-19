@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Hyper hyper => blackhole;
 
 for (0 => int i; i < 500; i++)

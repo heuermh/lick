@@ -20,6 +20,8 @@
 
 */
 
+@import "Chance.ck"
+
 public class QuasirandomWalk extends Chance
 {
     0.0 => float last;

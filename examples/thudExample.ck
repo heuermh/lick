@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 // noise sample
 Samples.createSample("samples/AkaiMpc60/OpenHat.wav") @=> Sample sample;
 

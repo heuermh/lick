@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 TouchOscServer touchOscServer;
 
 class PingLogger extends Procedure

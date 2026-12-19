@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 // download waveforms from http://www.adventurekid.se/AKRT
 
 SndBuf akwf;

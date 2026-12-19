@@ -20,5 +20,7 @@
 
 */
 
+@import "../lick"
+
 EmuDrumulator emuDrumulator;
 emuDrumulator.demo();

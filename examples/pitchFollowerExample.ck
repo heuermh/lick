@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 PitchFollower pitchFollower;
 
 class Dump extends FloatProcedure

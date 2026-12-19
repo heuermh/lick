@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 // AlesisQX25 --> MeeBlip micro MIDI mapping
 MeeBlipMidi meeBlip;
 

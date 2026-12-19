@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 EnvelopeTremolo envelopeTremolo;
 
 1.0 => envelopeTremolo.mix;

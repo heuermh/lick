@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Hall hall => dac;
 
 hall.stop();

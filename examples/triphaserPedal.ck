@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Triphaser triphaser;
 
 triphaser.high.hyperLfo();

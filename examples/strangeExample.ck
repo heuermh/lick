@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Strange strange => dac;
 
 16.0 => strange.resonance;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 RolandTr909 rolandTr909;
 
 TimeSignature.common(90) @=> TimeSignature ts;

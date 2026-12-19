@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 EchoArray echoArray;
 adc => echoArray => dac;
 

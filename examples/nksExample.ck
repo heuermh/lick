@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Nks nks => dac;
 Sometimes sometimes;
 

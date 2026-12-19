@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 TimeSignature.common(110) @=> TimeSignature t;
 
 32.703 => float c;

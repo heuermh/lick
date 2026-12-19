@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SYTunings syTunings;
 
 <<<"by name...">>>;

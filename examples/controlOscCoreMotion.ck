@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 ControlOscServer controlOsc;
 
 class Accelerometer extends FloatFloatFloatProcedure

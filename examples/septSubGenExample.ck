@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 1::second => now;
 
 SeptSubGen sept;

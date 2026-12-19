@@ -20,6 +20,10 @@
 
 */
 
+      
+@import "../lick"
+
+
 BigMono bigMono;
 TimeSignature.common(130) @=> TimeSignature t;
 

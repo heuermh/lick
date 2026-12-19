@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Shim shim => dac;
 
 shim.stop();

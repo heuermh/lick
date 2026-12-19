@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Verb verb => dac;
 
 verb.stop();

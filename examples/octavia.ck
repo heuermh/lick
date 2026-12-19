@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class DcOffset extends Chugen
 {
     fun float tick(float in)

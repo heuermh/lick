@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 /*
 
    when volume drops below a cutoff, set pitshift from follower to some interval

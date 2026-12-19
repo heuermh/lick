@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Glider glider => dac;
 
 <<<"ready">>>;

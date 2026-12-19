@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Ring ring => dac;
 
 <<<"ready">>>;

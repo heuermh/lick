@@ -19,6 +19,8 @@
 
 */
 
+@import "../lick"
+
 adc => Tremolo tremolo => DigitalDelay delay => Amp amp => Cabinet cabinet => GVerb gverb => dac;
 
 1.0 => tremolo.mix;

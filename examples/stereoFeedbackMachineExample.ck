@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 StereoFeedbackMachine fm;
 
 1200::ms => fm.delay1.delayL.max;

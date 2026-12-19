@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => TimeModulator tm => dac;
 
 <<<"ready">>>;

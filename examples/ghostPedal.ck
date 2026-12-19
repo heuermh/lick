@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Ghost ghost;
 
 0.8 => ghost.mix;

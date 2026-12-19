@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 EnvelopeTrigger trigger;
 
 adc => trigger.env => blackhole;

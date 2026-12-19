@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Totter totter;
 
 totter.stop();

@@ -1,3 +1,4 @@
+@import "../lick"
 /*
 
     LiCK  Library for ChucK.

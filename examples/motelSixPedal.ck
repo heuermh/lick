@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 MotelSix six;
 
 class Toggle extends Procedure
@@ -95,4 +97,3 @@ decreaseRate @=> stomp.button3Down;
 togglePitchShift @=> stomp.button4Down;
 
 stomp.open(0);
-

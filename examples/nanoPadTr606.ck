@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 NanoPad nanoPad;
 RolandTr606 rolandTr606;
 

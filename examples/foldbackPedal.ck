@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Foldback foldback => dac;
 
 foldback.stop();

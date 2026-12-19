@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 PodHd500Midi podHd500;
 podHd500.open(0);
 

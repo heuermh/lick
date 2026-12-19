@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 // requires a MIDI loopback device, such as IAC driver on OSX
 MidiIn midiIn;
 MidiMsg midiInMsg;

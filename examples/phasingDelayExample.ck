@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => PhasingDelay phasingDelay => dac;
 
 1::minute => now;

@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => FeedbackMachine fm => dac;
 
 fm.dualPingpong(0.8);

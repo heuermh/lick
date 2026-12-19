@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 Dist dist;
 AtanDist atanDist;
 TanhDist tanhDist;

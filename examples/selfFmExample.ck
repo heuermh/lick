@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 SelfFm self => dac;
 
 for (0 => int i; i < 20; i++) {

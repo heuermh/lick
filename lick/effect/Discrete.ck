@@ -22,6 +22,10 @@
 
 // todo: params need tweaking
 
+@import "AnalogDelay.ck"
+@import "DigitalDelay.ck"
+@import "Mesmerizer.ck"
+
 public class Discrete extends Effect
 {
    DigitalDelay preDelay;

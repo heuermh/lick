@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Masa masa;
 
 masa.stop();

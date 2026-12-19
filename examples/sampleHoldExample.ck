@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Noise n => SampleHold sh => blackhole;
 
 400::ms => sh.hold;

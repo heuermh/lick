@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 RolandTr808 tr808;
 IntIntProcedure noop;
 

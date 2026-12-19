@@ -19,6 +19,8 @@
     along with LiCK.  If not, see <http://www.gnu.org/licenses/>.
 
 */
+@import "../lick"
+
 
 BigMono bigMono;
 bigMono.demo();

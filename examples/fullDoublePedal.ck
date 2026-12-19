@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 FullDouble fullDouble;
 
 class Toggle extends Procedure

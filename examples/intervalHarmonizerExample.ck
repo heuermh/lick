@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Intervals.perfectFourth() @=> Interval perfectFourth;
 
 Harmonizers.asc(perfectFourth) @=> Harmonizer harmonizer;

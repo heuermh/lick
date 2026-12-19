@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 IntervalFm intervalFm => dac;
 
 Intervals.majorThird().asc() @=> Interval asc;

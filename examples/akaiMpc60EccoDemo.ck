@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 <<<"demo">>>;
 AkaiMpc60 akaiMpc60;
 //akaiMpc60.demo();

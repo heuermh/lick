@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 TimeSignature.common(90) @=> TimeSignature t;
 
 Banks banks => ADSR adsr => dac;

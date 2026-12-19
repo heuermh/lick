@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Spekt spekt;
 
 spekt.ascendingEq();

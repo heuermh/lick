@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 AdsrTremolo adsrTremolo;
 
 adsrTremolo.stop();

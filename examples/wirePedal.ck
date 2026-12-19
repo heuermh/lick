@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Wire wire => dac;
 
 0.8 => wire.mix;

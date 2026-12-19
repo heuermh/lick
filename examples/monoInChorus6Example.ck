@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 MonoInChorus6 chorus;
 chorus.outputL => dac.left;
 chorus.outputR => dac.right;

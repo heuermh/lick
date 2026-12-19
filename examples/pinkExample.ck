@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Noise n;
 0.2 => n.gain;
 Pke pke;

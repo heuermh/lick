@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 class Dump extends IntIntProcedure
 {
   fun void run(int x, int y)

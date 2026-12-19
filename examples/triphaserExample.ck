@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 adc => Triphaser triphaser => dac;
 
 triphaser.high.hyperLfo();

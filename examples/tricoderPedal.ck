@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Tricoder tricoder;
 
 tricoder.high.hyperLfo();

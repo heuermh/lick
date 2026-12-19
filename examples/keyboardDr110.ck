@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 BossDr110 bossDr110;
 
 ArrayList keyMapping;

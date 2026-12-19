@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 class FloatMsg extends FloatProcedure
 {
     fun void run(float value)

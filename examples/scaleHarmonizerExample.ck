@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 Scales.minorBlues(220.0) @=> Scale minorBlues;
 
 Harmonizers.asc(minorBlues) @=> Harmonizer harmonizer;

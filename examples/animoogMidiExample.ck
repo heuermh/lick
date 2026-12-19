@@ -20,6 +20,9 @@
 
 */
 
+@import "../lick"
+
+
 // first open a network MIDI session to Animoog app on iPad/iPhone
 AnimoogMidi animoog;
 animoog.open(0);

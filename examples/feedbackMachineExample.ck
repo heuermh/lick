@@ -20,6 +20,8 @@
 
 */
 
+@import "../lick"
+
 FeedbackMachine fm;
 
 1200::ms => fm.delay1.delay.max;
